@@ -1,0 +1,15 @@
+.git
+.github
+__pycache__
+*.pyc
+.venv
+venv
+docs
+scripts
+.env
+.env.*
+!.env.example
+# runtime data and models are mounted, never baked in
+data
+storage
+README.md
