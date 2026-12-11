@@ -1,0 +1,33 @@
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.dockerignore
+!/.env.example
+!/.gitattributes
+!/.github/
+/.github/*
+!/.github/workflows/
+!/.gitignore
+!/app.py
+!/compose.yaml
+!/config/
+!/Dockerfile
+!/README.md
+!/requirements.txt
+!/scripts/
+!/src/
+/src/*
+!/src/assets/
+!/src/chains/
+!/src/embeddings/
+!/src/ingestion/
+!/src/llm/
+!/src/loaders/
+!/src/pages/
+!/src/processing/
+!/src/prompts/
+!/src/retrieval/
+!/src/utils/
+
+# Generated inside the allowed folders
+__pycache__/
+*.py[cod]
